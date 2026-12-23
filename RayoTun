@@ -1,12 +1,12 @@
 {
   "format": "rayotun-remote-config",
   "formatVersion": 2,
-  "version": 1,
+  "version": 2,
   "notes": "Update",
   "generatedAt": "2026-12-23",
   "kdf": "PBKDF2-HMAC-SHA256",
   "kdfIterations": 120000,
-  "salt": "ObbTI8Jh5afdcmNcmw5OaA==",
-  "iv": "6eOTvsixDrcaFoL1",
-  "data": "qnAvCbOIsC3sUWjDEseGDsaqa/uJ5I2H6uXDwxSFpIsIeJE4MktRoyMSHNahFze+KLsu6J9KEJWqMd3Fmk7weUkNqA5WoOO9NCQUGgw9NYRRM228UwydEa3H8xaaE50goqoLnCjbcWCVTiwF+sPnwsI8q6pK2s1etVKrEmXWPBT5jI401/9VrBmkt+nH9pqLnBqVgm/+D21Tjd7XRuRjvdmFlWxWJH8UKlJe+Ncp7g8pbzT0EeOSEnsI7bbYVcs6ZcKCK542d+xr2Tvsamq4oU12BwwpSu4y6HsiKsjIFaCPGQM0B4ApDFTqGN8Z5+Cy7CNH1og=",
-  "signature": "MEQCIAZWoOSTGfIblqANGD9io3yhBvH+uoaf8WtoVURyGcJ7AiBL5LeaoOelhcKN5Q7ZWSYnr/RzonDoS0Yg/ZhTeS21kg=="}
+  "salt": "Sr+kzM3I0unEEy33WP5IkA==",
+  "iv": "l/EoguYdXqWuWtfQ",
+  "data": "yab1LZJjeBkK9UOKvOXxRf6yAaHxSYizBWvvx1hZrO56rcElRjj2C8dOdtpVY5xfWtRMjNANGvx1q4ZUuIq5A8Uw5kB4ZLR0mdNMU9BjkqNGuWLgQw1uqjBho/M7jWgnSdHaDvOF2nayI3hcpB7OoW+muz51iadtNDVRZDmGhUVnFTNejOrl+k6OiHbVrYsEwPFZn5ijRKlvafgbJq3BPvwUyFvnobec2a15eB2eOlIKMjSbODT+cCReAc7ftOyJczbNvNEUqEJxGRwuvjdpnRjmyfntOJ8TbpXvdMM+Sor82rdHOydDgaS8spB2og1ayNoiRi4w6aWHIXsdJswcS0E=",
+  "signature": "MEUCICM2oC+SRzXPkP8SFKmMfLeNlUxNbTwRuFsj4+Ifd1HVAiEA6UymfV1dDnldjvg3mZHAc32cMgenmwZSYwEW+9URy3U="}
