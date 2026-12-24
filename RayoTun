@@ -1,12 +1,12 @@
 {
   "format": "rayotun-remote-config",
   "formatVersion": 2,
-  "version": 3,
+  "version": 4,
   "notes": "Update",
   "generatedAt": "2026-12-24",
   "kdf": "PBKDF2-HMAC-SHA256",
   "kdfIterations": 120000,
-  "salt": "53jCDdUSVUJS0FOtpIUXtQ==",
-  "iv": "vGo+W7I1o8VLEq/t",
-  "data": "gMNtAUem+i14u8LLCNgdoQ7Td4x9Uj/trOIC4+JKZgX+y8RdTpQjtCUw1GgfqvafU3wK+1eVTwuQ1ujYXybMdxwCMehZE7tNdAOiQI+O5oV8LO/HxjDqyzuXHv8qROePinh1PNnIgLRuhM+CtjVxcLjvRsEh/Ozkq6vvRpBxgKj0dsmHC87YYqdcNsptF6JskM6SWn3c0YxUW7y6ksx6eL+f+2zBfiXAN+3FcuzeCEI9jLm6CFSR0c35V6OfNiEuecWatJQndUXb52GUNgGKyinlIazQQLe023bQG077eNRK8JTKoQwW/iU4LeALK2KJbz7hS0o9nHX8b4Hr3w3zGuQ=",
-  "signature": "MEYCIQDhaun12GzDT7PwtD52ojzTIj+Pyoiy+U/XwfdS3BIxPQIhAM2G2uK6elSVha/bSIexU0Ky9uBTqzGZsOgT3IGRTDbn"}
+  "salt": "cFw5q11OUbQ97x/IF8IM/A==",
+  "iv": "NG4pWmUth6hAKkT/",
+  "data": "Aw7i3uQtS7A9Y0e1ExLFoLUpKJ8IFlDauXSqHqEGWev4fKfn8fT46a7wKMVlGOKRHqG9Rf2cSRCXCaS2r90o/HatkHycqmlYyu4yB+QMDcoJBDxXJfOoYq4GO+4XnJpMwEhAdBH7dppDyceghmge+CugFHRiXGCfJFBLHoUewbDEEwNAajg9/oRWGSkJuO4aMDvD3Z6su51j2o5aVNa/koYDLJrkss9m27txJuMe4M2XlXiHut+Gftb5IWrEoCtbRn0844BoHE1F97/rWgHrut+p1iqlfugaKYHml9raXmYSNSrh5lAHwEcH+6lG4gK9FtiNErY8ztNRhn4ztpC3VwbP0sDaMLR6gSTQIOa+0S3Un+MrQQKE8lJkvd2PO4CLUEQKL4kZf8gP5628BkRhSZJxaF/pw714dcXnetgSgxPb8EC33iNUAI3IifUlxG7Qy/LJH2GZctRn3nBltJP/EjgMAZwqrdU15ojWNZNCYXdg2SfvrFzAKp5Se1HTZj6ZcCj4dThXRQxftnHw2oOLP0jgWqmQSSvK1szCLqu3uK6myUwNx1+C3afj5I7aWj7dAXeuU9XDm0G0r0rEggwFjov+mKaGOlvGA7z+4Iv7gy8EJWXdinA7y0xzsn5CoJ6ND17ejTRK2cKTpOD8NGjxOwJc/CBJcfCulOlq6Dgi0f6bRj3A0CaUHQnI0BW4grEqeQlI0JxzCnPV4ldE1EIjAL1VSfPDydYtgGysNocl0wBtMQN6XSr2wkJmh5FgOtzXxKlUYfzw9dgdlBobnFxGpzblmUIiwtXM44OnT92R/ju8wA+duPYxWhusYYce9GnQZuC0eAEIfJzMEqYWKWgwwfjAgfFwkYPWxThiLlg3b9I=",
+  "signature": "MEYCIQCpjNNrlp1BqY5j7NgISTh2Gsw4t8Wi4i9azuWemtwiZwIhAMJ8AiVfYsuIvzaSqe7d+ha3O06r4C0k5O49Tp42H5Of"}
